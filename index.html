@@ -147,6 +147,30 @@
         color: var(--muted);
         font-size: 13px;
       }
+      .project-figure {
+        margin: 20px 0 14px;
+      }
+      .project-figure a {
+        display: block;
+      }
+      .project-figure img {
+        display: block;
+        max-width: 100%;
+        height: auto;
+        border: 1px solid var(--line);
+        border-radius: 4px;
+        background: #fff;
+      }
+      .project-link {
+        font-size: 14px;
+      }
+      .about-photo {
+        display: block;
+        width: 100%;
+        height: auto;
+        border-radius: 4px;
+        margin-bottom: 28px;
+      }
       @media (max-width: 580px) {
         header,
         main,
@@ -183,11 +207,10 @@
   <body>
     <header>
       <nav aria-label="Main navigation">
-        <a class="brand" href="#about">My portfolio</a>
         <div class="navlinks">
           <a href="#about">About</a>
-          <a href="#projects">Projects</a>
           <a href="#experience">Experience</a>
+          <a href="#projects">Projects</a>
           <a href="#skills">Skills</a>
           <a href="#reflections">Reflections</a>
         </div>
@@ -196,7 +219,14 @@
     <main>
       <section class="" id="about">
         <h1>About me</h1>
-        <p class="subtitle">Data Science student at York University</p>
+        <p class="subtitle">
+          Arina Kolodeznikova - Data Science student at York University
+        </p>
+        <img
+          class="about-photo"
+          src="images/my_picture.png"
+          alt="A photo of me in front of Mount Fuji"
+        />
         <p>
           I am an international student from Russia (привет!) pursuing a degree
           in Data Science at York University. I have always been drawn to
@@ -239,7 +269,6 @@
             Student IT Infrastructure Support Analyst · September 2023 – April
             2024
           </div>
-
           <p>
             During my eight-month work term at the Canada Revenue Agency, I
             provided technical support to employees, investigated and resolved
@@ -247,42 +276,22 @@
             records. I also used Excel and VBA to automate reporting tasks
             related to hardware deployment and service requests.
           </p>
-
-          <p>
-            Working directly with non-technical users taught me how to adapt my
-            communication to different audiences and explain technical concepts
-            in an accessible way. Throughout my work term, I consistently
-            exceeded service delivery targets and received positive feedback
-            from clients.
-          </p>
-
-          <p>
-            This experience strengthened not only my technical and
-            problem-solving skills but also my ability to work with others in a
-            professional environment.
-          </p>
         </article>
-
         <article class="project">
           <h3>Volunteering</h3>
-
           <p>
             <strong>Toronto International Film Festival (2026)</strong><br />
-            Volunteered as part of The Market.
           </p>
-
           <p>
             <strong>Hack the North (2023)</strong><br />
             Assisted hackathon participants with 3D printing and provided
             general guidance throughout the event.
           </p>
-
           <p>
             <strong>Collision Conference (2023)</strong><br />
             Assisted with attendee registration, provided guest support, and
             helped collect data to improve the attendee experience.
           </p>
-
           <p>
             <strong>Psychological Centre “Doverie” (2019–2020)</strong><br />
             Helped organize educational and recreational activities and provided
@@ -295,6 +304,24 @@
         <article class="project">
           <h3>Canadian Wages and AI Adoption Analysis</h3>
           <div class="tags">Python / pandas / EDA</div>
+          <figure class="project-figure">
+            <a href="images/ai_wages.png" target="_blank">
+              <img
+                src="images/ai_wages.png"
+                alt="Canadian wages 2012 - 20124"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+          <p class="project-link">
+            <a
+              href="https://github.com/arilloid/ai-adoption-wages-impact-analysis"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View project on GitHub ↗
+            </a>
+          </p>
           <p>
             As part of a group project for my Intro to Data Science course at
             York University, I investigated the relationship between AI adoption
@@ -309,6 +336,24 @@
         <article class="project">
           <h3>Data Jobs Dashboard</h3>
           <div class="tags">Power BI / Power Query / DAX</div>
+          <figure class="project-figure">
+            <a href="images/dashboard.png" target="_blank">
+              <img
+                src="images/dashboard.png"
+                alt="Power BI Data Jobs Dashboard"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+          <p class="project-link">
+            <a
+              href="https://github.com/arilloid/data-jobs-dashboard-powerBI"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View project on GitHub ↗
+            </a>
+          </p>
           <p>
             I developed an interactive Power BI dashboard to analyze trends in
             the 2024 data job market using over 479,000 job postings. I used
@@ -323,6 +368,24 @@
         <article class="project">
           <h3>Addcom: AI-Powered Code Documentation</h3>
           <div class="tags">Python / LLMs / Poetry / GitHub Actions</div>
+          <figure class="project-figure">
+            <a href="images/addcom.png" target="_blank">
+              <img
+                src="images/addcom.png"
+                alt="The terminal output after running addcom"
+                loading="lazy"
+              />
+            </a>
+          </figure>
+          <p class="project-link">
+            <a
+              href="https://github.com/arilloid/addcom"
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              View project on GitHub ↗
+            </a>
+          </p>
           <p>
             I developed Addcom, a Python command-line tool that uses large
             language models to automatically generate comments for source code.
